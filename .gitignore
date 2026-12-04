@@ -1,0 +1,38 @@
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Node / React ---
+node_modules/
+frontend/dist/
+npm-debug.log*
+
+# --- Rust ---
+target/
+Cargo.lock
+
+# --- Java / Maven ---
+target/
+.mvn/
+mvnw
+mvnw.cmd
+*.class
+
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+events.db
+
+# --- C++ / CMake ---
+build/
+*.exe
+*.o
+*.obj
+
+# --- Local Env ---
+.env
